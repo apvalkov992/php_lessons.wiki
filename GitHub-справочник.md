@@ -1,5 +1,7 @@
 # Справка по GitHub
 
+[< Назад](https://github.com/apvalkov/php_lessons/wiki/Главная)
+
 * `git clone git@github.com:username/repo_name.git` - клонирование репозитория
 * `git status` - статус локальных изменений
 * `git add .` - добавить все изменения к коммиту
